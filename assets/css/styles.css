@@ -46,6 +46,10 @@ body.is-locked {
   height: 100vh;
 }
 
+HTML, body{
+Overflow-x: hidden
+}
+
 [hidden] { display: none !important; }
 
 img, svg { max-width: 100%; }
