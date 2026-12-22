@@ -99,7 +99,7 @@ window.INVITACION = {
     title: "Regalos",
     text: "Quiero que sepas que tu presencia es lo más importante en mi fiesta. Si deseas hacerme un presente, podés hacerlo por transferencia a mi cuenta:",
     aliasLabel: "Alias",
-    alias: "luno.noe",
+    alias: "emma.27.vz.mp",
     copyButton: "Copiar alias",
     copiedText: "¡Alias copiado!",
     copyErrorText: "No se pudo copiar. Seleccionalo manualmente."
@@ -196,7 +196,7 @@ window.INVITACION = {
      deadlineISO: fecha y hora reales en las que se cierra la confirmación.
      deadlineText: texto principal ({fecha} se reemplaza por deadlineLabel).
      closedText: mensaje que se muestra cuando el plazo ya terminó.
-     whatsapp: número que recibe las confirmaciones (ej. "543816548769").
+     whatsapp: número que recibe las confirmaciones (ej. "543832476340").
      Si whatsapp y endpoint quedan vacíos, la confirmación solo se guarda
      en el dispositivo del invitado. */
   rsvp: {
