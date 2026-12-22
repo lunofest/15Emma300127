@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#040405">
+  <title>Mis XV Años · Emma Maité</title>
+  <meta name="description" content="Acompaña a Emma Maité a celebrar sus XV Años en Coyote Night Club. Confirma tu asistencia, conoce los detalles y comparte tus recuerdos.">
+  <!-- Open Graph (vista previa al compartir el enlace) -->
+  <meta property="og:title" content="Emma Maité - Mis XV Años">
+  <meta property="og:description" content="¡La cuenta regresiva ha comenzado! Descubre los detalles y confirma tu asistencia.">
+  <meta property="og:image" content="https://lunofest.github.io/15Emma300127/assets/imagenes/miniatura.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Emma Maité - Mis XV Años">
+  <meta property="og:url" content="https://lunofest.github.io/15Emma300127/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="is-locked">
+
+  <!-- ===================== Sprite SVG (iconos y texturas) ===================== -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="g-tiles" width="26" height="19" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
+        <rect width="26" height="19" fill="#151516"/>
+        <rect width="13" height="9.5" fill="#d8d9db"/>
+        <rect x="13" y="9.5" width="13" height="9.5" fill="#a2a3a5"/>
+        <rect x="13" width="13" height="9.5" fill="#5c5d5f"/>
+        <rect y="9.5" width="13" height="9.5" fill="#e4e5e7"/>
+        <path d="M0 0h26M0 9.5h26M0 0v19M13 0v19" stroke="#0d0d0e" stroke-width="1.25" opacity=".8"/>
+      </pattern>
+      <radialGradient id="g-ballShade" cx="34%" cy="28%" r="78%">
+        <stop offset="0" stop-color="#e9eaec" stop-opacity=".42"/>
+        <stop offset=".28" stop-color="#d7d8da" stop-opacity=".06"/>
+        <stop offset=".6" stop-color="#0c0c0d" stop-opacity=".16"/>
+        <stop offset=".86" stop-color="#050506" stop-opacity=".62"/>
+        <stop offset="1" stop-color="#010102" stop-opacity=".92"/>
+      </radialGradient>
+      <radialGradient id="g-ballHi" cx="30%" cy="24%" r="45%">
+        <stop offset="0" stop-color="#e9eaec" stop-opacity=".9"/>
+        <stop offset=".4" stop-color="#d9dadc" stop-opacity=".28"/>
+        <stop offset="1" stop-color="#e9eaec" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="g-ballGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#d0d1d3" stop-opacity=".5"/>
+        <stop offset=".45" stop-color="#aaabad" stop-opacity=".2"/>
+        <stop offset="1" stop-color="#aaabad" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="g-metal" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e9eaec"/>
+        <stop offset=".25" stop-color="#cacbcd"/>
+        <stop offset=".5" stop-color="#858688"/>
+        <stop offset=".72" stop-color="#e1e2e4"/>
+        <stop offset="1" stop-color="#a9aaac"/>
+      </linearGradient>
+      <linearGradient id="g-silver" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e3e4e6"/>
+        <stop offset="1" stop-color="#a9aaac"/>
+      </linearGradient>
+      <linearGradient id="g-artLine" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e4e5e7"/>
+        <stop offset=".55" stop-color="#c8c9cb"/>
+        <stop offset="1" stop-color="#a0a1a3"/>
+      </linearGradient>
+      <linearGradient id="g-gemA" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e2e3e5"/>
+        <stop offset=".45" stop-color="#b4b5b7"/>
+        <stop offset="1" stop-color="#6c6d6f"/>
+      </linearGradient>
+      <linearGradient id="g-gemB" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e9eaec"/>
+        <stop offset="1" stop-color="#8c8d8f"/>
+      </linearGradient>
+      <linearGradient id="g-iconBg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e1e2e4"/>
+        <stop offset=".4" stop-color="#c7c8ca"/>
+        <stop offset=".72" stop-color="#9d9ea0"/>
+        <stop offset="1" stop-color="#78797b"/>
+      </linearGradient>
+
+      <symbol id="ico-discoball" viewBox="0 0 240 240">
+        <circle cx="120" cy="120" r="119" fill="url(#g-ballGlow)"/>
+        <circle cx="120" cy="120" r="96" fill="#060607" opacity=".85"/>
+        <circle cx="120" cy="120" r="92" fill="url(#g-tiles)"/>
+        <circle cx="120" cy="120" r="92" fill="url(#g-ballShade)"/>
+        <ellipse cx="95" cy="77" rx="37" ry="23" fill="url(#g-ballHi)" transform="rotate(-24 95 77)"/>
+        <circle cx="120" cy="120" r="92" fill="none" stroke="#dbdcde" stroke-opacity=".55" stroke-width="1.3"/>
+        <g fill="#e9eaec">
+          <path d="M84 64l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" opacity=".95"/>
+          <path d="M173 114l2.4 7.2 7.2 2.4-7.2 2.4-2.4 7.2-2.4-7.2-7.2-2.4 7.2-2.4z" opacity=".85"/>
+          <path d="M150 162l1.6 4.8 4.8 1.6-4.8 1.6-1.6 4.8-1.6-4.8-4.8-1.6 4.8-1.6z" opacity=".7"/>
+        </g>
+      </symbol>
+
+      <symbol id="ico-spark" viewBox="0 0 24 24">
+        <path d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12C7.2 11.1 11.1 7.2 12 0z" fill="currentColor"/>
+      </symbol>
+
+      <symbol id="ico-gem" viewBox="0 0 64 76">
+        <path d="M32 70 C22 56 6 44 6 25 C6 13 16 5 26 8 C29 9 31 11 32 14 C33 11 35 9 38 8 C48 5 58 13 58 25 C58 44 42 56 32 70 Z" fill="url(#g-gemA)" stroke="#dbdcde" stroke-width="1.3" stroke-linejoin="round"/>
+        <path d="M32 14 L20 30 L32 70 L44 30 Z" fill="url(#g-gemB)" opacity=".75"/>
+        <path d="M32 14 V70 M20 30 H44 M26 20 L20 30 M38 20 L44 30" fill="none" stroke="#e9eaec" stroke-opacity=".7" stroke-width=".9"/>
+      </symbol>
+
+      <symbol id="ico-dress" viewBox="0 0 220 170">
+        <!-- Vestido -->
+        <g fill="none" stroke="url(#g-artLine)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M54 30 C55 38 59 45 62 50"/>
+          <path d="M86 30 C85 38 81 45 78 50"/>
+          <path d="M62 50 C66 60 74 60 78 50 C81 60 82 73 79 86 L61 86 C58 73 59 60 62 50 Z" fill="rgba(205, 206, 208, .10)"/>
+          <path d="M60 86 Q70 90 80 86"/>
+          <path d="M61 86 C48 104 34 132 27 158 C42 165 98 165 113 158 C106 132 92 104 79 86 Z" fill="rgba(205, 206, 208, .07)"/>
+          <path d="M63 90 C55 112 45 136 40 158" opacity=".65"/>
+          <path d="M68 90 C66 114 62 140 60 160" opacity=".5"/>
+          <path d="M73 90 C78 114 84 138 88 159" opacity=".6"/>
+          <path d="M77 90 C88 110 98 134 104 155" opacity=".65"/>
+          <path d="M31 156 C48 161 92 161 109 156" opacity=".7"/>
+        </g>
+        <!-- Traje -->
+        <g fill="none" stroke="url(#g-artLine)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M141 50 C131 54 125 62 123 74 L128 96 L133 150 L150 152 L154 147 L158 152 L175 150 L180 96 L185 74 C183 62 177 54 167 50 L154 86 Z" fill="rgba(205, 206, 208, .08)"/>
+          <path d="M145 51 L154 86 L163 51 L158 49 L154 64 L150 49 Z" fill="rgba(223, 224, 226, .35)"/>
+          <path d="M154 86 L138 62 L145 52"/>
+          <path d="M154 86 L170 62 L163 52"/>
+          <path d="M152 50 L140 44 L140 57 Z" fill="rgba(205, 206, 208, .25)"/>
+          <path d="M156 50 L168 44 L168 57 Z" fill="rgba(205, 206, 208, .25)"/>
+          <circle cx="154" cy="50.5" r="2.6" fill="#cfd0d2"/>
+          <circle cx="154" cy="103" r="1.6" fill="#cfd0d2"/>
+          <circle cx="154" cy="120" r="1.6" fill="#cfd0d2"/>
+          <path d="M164 104 L176 104" opacity=".8"/>
+          <path d="M126 70 C124 86 127 100 130 112" opacity=".55"/>
+          <path d="M182 70 C184 86 181 100 178 112" opacity=".55"/>
+        </g>
+        <!-- Brillos -->
+        <g fill="#e9eaec">
+          <path d="M63 112l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" opacity=".9"/>
+          <path d="M92 128l1.2 3.2 3.2 1.2-3.2 1.2-1.2 3.2-1.2-3.2-3.2-1.2 3.2-1.2z" opacity=".75"/>
+          <path d="M132 105l1.2 3.2 3.2 1.2-3.2 1.2-1.2 3.2-1.2-3.2-3.2-1.2 3.2-1.2z" opacity=".7"/>
+          <circle cx="78" cy="140" r="1.1" opacity=".8"/><circle cx="52" cy="145" r="1" opacity=".7"/>
+        </g>
+      </symbol>
+
+      <symbol id="ico-envelope" viewBox="0 0 160 110">
+        <g fill="none" stroke="url(#g-artLine)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="14" y="24" width="132" height="76" rx="9" fill="rgba(205, 206, 208, .07)"/>
+          <path d="M14 34 L80 78 L146 34"/>
+          <path d="M22 98 L64 62 M138 98 L96 62" opacity=".55"/>
+          <circle cx="80" cy="68" r="13" fill="#070708"/>
+          <path d="M80 75 C74 68.5 73 63.5 76.2 61.8 C78 60.9 79.4 61.8 80 63 C80.6 61.8 82 60.9 83.8 61.8 C87 63.5 86 68.5 80 75 Z" fill="url(#g-silver)" stroke="none"/>
+        </g>
+        <g fill="#e9eaec">
+          <path d="M126 14l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" opacity=".9"/>
+          <path d="M28 16l1.1 3 3 1.1-3 1.1-1.1 3-1.1-3-3-1.1 3-1.1z" opacity=".75"/>
+        </g>
+      </symbol>
+
+      <symbol id="ico-music" viewBox="0 0 96 96">
+        <rect x="14" y="14" width="68" height="68" rx="16" fill="url(#g-iconBg)" stroke="#e9eaec" stroke-opacity=".55" stroke-width="1.5" transform="rotate(-6 48 48)"/>
+        <rect x="20" y="20" width="56" height="56" rx="11" fill="none" stroke="#545557" stroke-opacity=".45" stroke-width="1.2" transform="rotate(-6 48 48)"/>
+        <g transform="rotate(-6 48 48)">
+          <path d="M42 58 V36 L62 31 V53" fill="none" stroke="#28292b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="37" cy="59" r="5.5" fill="#28292b"/><circle cx="57" cy="54" r="5.5" fill="#28292b"/>
+        </g>
+        <path d="M74 18l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" fill="#e9eaec" opacity=".9"/>
+      </symbol>
+
+      <symbol id="ico-check" viewBox="0 0 96 96">
+        <circle cx="48" cy="48" r="37" fill="none" stroke="url(#g-metal)" stroke-width="9"/>
+        <circle cx="48" cy="48" r="31" fill="rgba(233, 234, 236, .035)"/>
+        <circle cx="48" cy="48" r="41.5" fill="none" stroke="#e9eaec" stroke-opacity=".25" stroke-width=".8"/>
+        <path d="M30 49 L43 62 L67 35" fill="none" stroke="url(#g-metal)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M30 49 L43 62 L67 35" fill="none" stroke="#e9eaec" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+
+      <symbol id="ico-copy" viewBox="0 0 24 24">
+        <rect x="9" y="9" width="11" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M5.5 15H5a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2H13a2 2 0 0 1 2 2V6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </symbol>
+
+      <symbol id="ico-calendar" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ===================== Capas de fondo ===================== -->
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="cascade cascade--left" aria-hidden="true"></div>
+  <div class="cascade cascade--right" aria-hidden="true"></div>
+
+  <!-- ===================== Portada / Sobre ===================== -->
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Abrir invitación">
+    <div class="intro__glow" aria-hidden="true"></div>
+    <span class="spark spark--i1" aria-hidden="true"></span>
+    <span class="spark spark--i2" aria-hidden="true"></span>
+    <span class="spark spark--i3" aria-hidden="true"></span>
+    <span class="spark spark--i4" aria-hidden="true"></span>
+    <div class="intro__inner">
+      <div class="envelope" id="envelope" aria-hidden="true">
+        <div class="envelope__back"></div>
+        <div class="envelope__card">
+          <span class="envelope__sig">Mis XV Años</span>
+          <svg class="envelope__ball" viewBox="0 0 240 240"><use href="#ico-discoball"/></svg>
+          <span class="envelope__script">Emma Maité</span>
+        </div>
+        <div class="envelope__front"></div>
+        <div class="envelope__flap"></div>
+        <div class="envelope__seal"><span>XV</span></div>
+      </div>
+      <div class="intro__actions">
+        <button class="btn btn--open" id="openInvitation" type="button">
+          <span class="btn__spark" aria-hidden="true">✦</span>
+          <span class="btn__label">Abrir invitación</span>
+          <span class="btn__spark" aria-hidden="true">✦</span>
+        </button>
+        <p class="intro__hint">Una noche para recordar · Toca para abrir</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== Contenido ===================== -->
+  <main id="contenido">
+
+    <!-- Hero / Portada principal con video -->
+    <header class="section hero" id="inicio">
+      <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/imagenes/portada-poster.jpg" aria-hidden="true" tabindex="-1">
+        <source src="assets/portada.mp4" type="video/mp4">
+      </video>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__kicker reveal">Mis <span class="hero__xv">XV</span> Años</p>
+        <h1 class="hero__name reveal" style="--d:.15s"><span class="script" id="heroFirstName">Emma Maité</span></h1>
+        <p class="hero__lastname reveal" style="--d:.3s" id="heroLastName">Velardez</p>
+        <div class="ornament reveal" style="--d:.45s" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 64 76"><use href="#ico-gem"/></svg>
+          <span></span>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#invitacion" aria-label="Desliza para ver la invitación">
+        <span>Desliza</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </header>
+
+    <!-- Foto recuerdo (polaroid) -->
+    <div class="photo-spot photo-spot--right" id="foto-1" aria-hidden="true">
+      <figure class="snap snap--polaroid" style="--rot: 6deg; --w: clamp(230px, 66vw, 300px); --dur: 7.8s; --delay: -2.2s;">
+        <img class="snap__photo" src="assets/fotos/uno.webp" alt="" width="523" height="702" decoding="async">
+        <span class="spark spark--snap"></span>
+      </figure>
+    </div>
+
+    <!-- Mensaje + fecha -->
+    <section class="section invite" id="invitacion">
+      <p class="body-copy reveal" id="inviteText1">Con la bendición de Dios y el amor de mis padres, llego con alegría a este momento de mi vida, dejando atrás mi infancia y comenzando una nueva etapa llena de sueños.</p>
+      <p class="body-copy body-copy--alt reveal" style="--d:.1s; font-weight: 900;" id="inviteText2">Acompáñame a celebrar el inicio de este camino bajo el brillo de una noche inolvidable.</p>
+
+      <div class="date reveal" style="--d:.2s">
+        <h2 class="date__month" id="dateMonth">Enero</h2>
+        <div class="date__row">
+          <div class="date__cell"><span class="date__label" id="dateWeekday">Sábado</span></div>
+          <div class="date__day" id="dateDay">30</div>
+          <div class="date__cell"><span class="date__label" id="dateTime">22:00</span></div>
+        </div>
+        <p class="date__year" id="dateYear">2027</p>
+      </div>
+    </section>
+
+    <!-- Foto recuerdo (polaroid) + bola de disco decorativa -->
+    <div class="balls balls--single" id="bolas-1" aria-hidden="true">
+      <figure class="snap snap--polaroid" style="--rot: -6deg; --w: clamp(200px, 52vw, 260px); --dur: 8.2s; --delay: -3.4s;">
+        <img class="snap__photo" src="assets/fotos/dos.webp" alt="" width="523" height="523" decoding="async">
+        <span class="spark spark--snap"></span>
+      </figure>
+      <div class="balls__item" style="--size: clamp(74px, 11vw, 100px); --string: clamp(26px, 6vh, 56px); --dur: 7.5s; --delay: -2.4s;">
+        <span class="balls__string"></span>
+        <img class="balls__img" src="assets/imagenes/bolas/boladisco-1.webp" alt="" width="560" height="560" decoding="async">
+      </div>
+    </div>
+
+    <!-- Cuenta regresiva -->
+    <section class="section countdown" id="cuenta">
+      <img class="countdown__icon reveal" src="assets/imagenes/iconos/fiesta.webp" alt="" width="512" height="512" decoding="async">
+      <h2 class="script-title reveal">El Gran día en<span class="dots">...</span></h2>
+      <div class="count-grid reveal" id="countdown" style="--d:.1s" role="timer" aria-label="Cuenta regresiva para el evento">
+        <div class="count"><span class="count__num" data-unit="days">00</span><span class="count__label">Días</span></div>
+        <div class="count"><span class="count__num" data-unit="hours">00</span><span class="count__label">Horas</span></div>
+        <div class="count"><span class="count__num" data-unit="minutes">00</span><span class="count__label">Minutos</span></div>
+        <div class="count"><span class="count__num" data-unit="seconds">00</span><span class="count__label">Segundos</span></div>
+      </div>
+      <p class="countdown__note" id="countdownNote" hidden>El gran día ha llegado</p>
+    </section>
+
+    <!-- Foto recuerdo (arco con bola de disco) -->
+    <div class="photo-spot photo-spot--right photo-spot--arch" id="foto-3" aria-hidden="true">
+      <figure class="snap snap--arch snap--focus-top" style="--rot: 5deg; --w: clamp(270px, 76vw, 360px); --dur: 8.4s; --delay: -1.4s;">
+        <img class="snap__photo" src="assets/fotos/tres.webp" alt="" width="523" height="702" decoding="async">
+        <img class="snap__ball snap__ball--tr" src="assets/imagenes/bolas/boladisco-1.webp" alt="" width="560" height="560" decoding="async">
+        <span class="spark spark--snap"></span>
+      </figure>
+    </div>
+
+    <!-- Lugar -->
+    <section class="section venue" id="lugar">
+      <svg class="venue__gem reveal" viewBox="0 0 64 76" aria-hidden="true"><use href="#ico-gem"/></svg>
+      <h2 class="reveal" style="--d:.08s">
+        <span class="script-title script-title--md" id="venueLine1">Coyote</span>
+        <span class="venue__name" id="venueLine2">Night Club</span>
+      </h2>
+      <p class="venue__address reveal" style="--d:.16s" id="venueAddress" hidden></p>
+      <div class="venue__actions reveal" style="--d:.24s">
+        <a class="btn btn--pill" id="mapsLink" href="https://maps.app.goo.gl/JQRJWRqTbyb1KrbC8?g_st=aw" target="_blank" rel="noopener">Ver ubicación</a>
+        <a class="link-subtle" id="calendarLink" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=Nm11OXU5MTU2bjY0dDBzcGtsaTRhZWFwaXUgbHVub2Nvb3JwQG0&amp;tmsrc=lunocoorp%40gmail.com" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-calendar"/></svg>
+          Agregar al calendario
+        </a>
+      </div>
+    </section>
+
+    <!-- Bolas de disco decorativas -->
+    <div class="balls balls--pair" id="bolas-2" aria-hidden="true">
+      <div class="balls__item" style="--size: clamp(58px, 9vw, 78px); --string: clamp(20px, 4vh, 40px); --dur: 6.8s; --delay: -1.2s;">
+        <span class="balls__string"></span>
+        <img class="balls__img" src="assets/imagenes/bolas/boladisco-2.webp" alt="" width="560" height="560" decoding="async">
+      </div>
+      <div class="balls__item" style="--size: clamp(78px, 12vw, 106px); --string: clamp(38px, 9vh, 76px); --dur: 8.2s; --delay: -3.6s;">
+        <span class="balls__string"></span>
+        <img class="balls__img" src="assets/imagenes/bolas/boladisco-1.webp" alt="" width="560" height="560" decoding="async">
+      </div>
+    </div>
+
+    <!-- Dress code -->
+    <section class="section dresscode" id="dresscode">
+      <img class="dresscode__art reveal" src="assets/imagenes/iconos/dresscode.webp" alt="" width="926" height="1110" decoding="async">
+      <h2 class="reveal" style="--d:.08s">
+        <span class="caps-title" id="dressTitle">Dress Code</span>
+        <span class="script-title script-title--md" id="dressScript">Elegante</span>
+      </h2>
+      <p class="body-copy body-copy--sm reveal" style="--d:.16s" id="dressText">La noche brilla con elegancia. Trajes impecables, vestidos sofisticados y mucho glamour para iluminar la pista.</p>
+
+      <div class="palette reveal" style="--d:.24s">
+        <h3 class="mini-title" id="paletteTitle">Colores reservados</h3>
+        <div class="swatch" id="swatch" role="img" aria-label="Colores reservados: celeste, azul plateado y blanco"></div>
+        <ul class="swatch__legend" id="swatchLegend"></ul>
+      </div>
+
+      <p class="body-copy body-copy--note reveal" style="--d:.32s" id="dressNote">El celeste, el azul, plateado y el blanco estarán reservados exclusivamente para la quinceañera. Agradecemos evitar el uso de estos colores en su vestimenta.</p>
+    </section>
+
+    <!-- Foto recuerdo (polaroid) -->
+    <div class="photo-spot photo-spot--left" id="foto-4" aria-hidden="true">
+      <figure class="snap snap--polaroid" style="--rot: -6.5deg; --w: clamp(230px, 66vw, 300px); --dur: 7.6s; --delay: -4.1s;">
+        <img class="snap__photo" src="assets/fotos/cuatro.webp" alt="" width="523" height="523" decoding="async">
+        <span class="spark spark--snap"></span>
+      </figure>
+    </div>
+
+    <!-- Regalos -->
+    <section class="section gifts" id="regalos">
+      <img class="gifts__icon reveal" src="assets/imagenes/iconos/regalos.webp" alt="" width="487" height="507" decoding="async">
+      <div class="reveal" style="--d:.1s">
+        <h2 class="script-title script-title--md" id="giftsTitle">Regalos</h2>
+        <p class="body-copy body-copy--sm" id="giftsText">Quiero que sepas que tu presencia es lo más importante en mi fiesta. Si deseas hacerme un presente, podés hacerlo por transferencia a mi cuenta:</p>
+      </div>
+      <div class="gift-alias reveal" style="--d:.2s">
+        <p class="gift-alias__box" id="giftAliasBox">
+          <span class="gift-alias__label" id="giftAliasLabel">Alias</span>
+          <strong class="gift-alias__value" id="giftAlias">luno.noe</strong>
+        </p>
+        <button class="btn btn--pill gift-alias__copy" id="copyAlias" type="button">
+          <svg class="gift-alias__ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-copy"/></svg>
+          <span id="copyAliasText">Copiar alias</span>
+        </button>
+        <p class="gift-alias__status" id="copyAliasStatus" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Foto recuerdo (arco con bola de disco) -->
+    <div class="photo-spot photo-spot--right photo-spot--arch" id="foto-5" aria-hidden="true">
+      <figure class="snap snap--arch snap--focus-top" style="--rot: 4.5deg; --w: clamp(270px, 76vw, 360px); --dur: 8.6s; --delay: -3s;">
+        <img class="snap__photo" src="assets/fotos/cinco.webp" alt="" width="523" height="702" decoding="async">
+        <img class="snap__ball snap__ball--bl" src="assets/imagenes/bolas/boladisco-2.webp" alt="" width="560" height="560" decoding="async">
+        <span class="spark spark--snap"></span>
+      </figure>
+    </div>
+
+    <!-- Recuerdos / QR -->
+    <section class="section memories" id="recuerdos">
+      <div class="reveal">
+        <img class="memories__icon" src="assets/imagenes/iconos/album.webp" alt="" width="287" height="260" decoding="async">
+        <h2 class="caps-title caps-title--lg" id="memoriesTitle">Código QR</h2>
+        <p class="memories__sub" id="memoriesSub">Recuerdos</p>
+      </div>
+      <div class="qr-frame reveal" id="qrFrame" style="--d:.1s">
+        <img src="assets/imagenes/qr.webp" alt="Código QR para compartir tus fotos de la fiesta" width="748" height="744">
+      </div>
+      <p class="body-copy body-copy--sm reveal" style="--d:.18s" id="memoriesText">¿Hiciste una foto increíble? Súbela aquí escaneando este código y compártela con todos.</p>
+      <!-- <p class="memories__caption reveal" style="--d:.26s" id="memoriesCaption">Código QR disponible el 30 de enero</p> -->
+      <div class="memories__actions reveal" style="--d:.34s">
+        <a class="btn btn--pill" id="albumLink" href="https://web.dotstheapp.com/a?group=2597426&dlBy=emma.velardez27&code=oldOkLHfsliQ&utm_source=guest&utm_medium=share&utm_campaign=guest_event_album&force_app=1" target="_blank" rel="noopener">Abrir álbum</a>
+      </div>
+    </section>
+
+    <!-- Bolas de disco decorativas -->
+    <div class="balls balls--cluster" id="bolas-3" aria-hidden="true">
+      <span class="spark spark--b1"></span>
+      <span class="spark spark--b2"></span>
+      <img class="balls__cluster-img" src="assets/imagenes/bolasdisco.webp" alt="" width="1240" height="1130" decoding="async">
+    </div>
+
+    <!-- Playlist -->
+    <section class="section playlist" id="playlist">
+      <div class="playlist__head reveal">
+        <div class="icon-badge"><img src="assets/imagenes/iconos/musica.webp" alt="" width="472" height="482" decoding="async"></div>
+        <h2 class="caps-title caps-title--lg" id="playlistTitle">Playlist</h2>
+        <p class="playlist__sub" id="playlistSub">¡Entre todos armaremos la mejor velada,<br>qué música recomiendas?</p>
+        
+      </div>
+
+      <div class="playlist__panel reveal" id="playlistPanel" style="--d:.12s">
+        <form class="stack-form" id="playlistForm" novalidate autocomplete="off">
+          <label class="form-title" for="playlistUrl" id="playlistCta">Recomienda un enlace</label>
+          <input class="input-pill" id="playlistUrl" name="url" type="url" inputmode="url" placeholder="Pega el enlace (Spotify, YouTube…)" aria-describedby="playlistError">
+          <p class="form-error" id="playlistError" role="alert" hidden></p>
+          <button class="btn btn--pill btn--sm" type="submit" id="playlistSubmit">Recomendar</button>
+        </form>
+        <div class="thanks" id="playlistThanks" hidden>
+          <h3 class="thanks__title" id="playlistThanksTitle">¡Gracias!</h3>
+          <p class="thanks__text" id="playlistThanksText">Tu recomendación ha sido guardada</p>
+          <button class="btn btn--pill btn--solid btn--sm" type="button" id="playlistAgain">Otra recomendación</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Foto recuerdo (polaroid) -->
+    <div class="photo-spot photo-spot--left" id="foto-6" aria-hidden="true">
+      <figure class="snap snap--polaroid" style="--rot: -6deg; --w: clamp(230px, 66vw, 300px); --dur: 7.9s; --delay: -2.8s;">
+        <img class="snap__photo" src="assets/fotos/seis.webp" alt="" width="523" height="702" decoding="async">
+        <span class="spark spark--snap"></span>
+      </figure>
+    </div>
+
+    <!-- Trivia -->
+    <section class="section trivia" id="trivia">
+      <div class="reveal">
+        <div class="trivia__badge" aria-hidden="true">?</div>
+        <h2 class="caps-title caps-title--lg" id="triviaTitle">Trivia</h2>
+        <p class="trivia__sub" id="triviaSub">¿Qué tanto me conoces?</p>
+      </div>
+      <div class="trivia__panel reveal" id="triviaPanel" style="--d:.12s"></div>
+    </section>
+
+    <!-- Asistencia -->
+    <section class="section rsvp" id="asistencia">
+      <div class="rsvp__head reveal">
+        <svg class="rsvp__check" viewBox="0 0 96 96" aria-hidden="true"><use href="#ico-check"/></svg>
+        <h2 class="script-title script-title--lg" id="rsvpTitle">Asistencia</h2>
+        <p class="caps-sub caps-sub--deadline" id="rsvpSub">Confirma tu presencia hasta el 10 de enero</p>
+        <p class="body-copy body-copy--sm" id="rsvpText">Confirma tu lugar en este día especial.</p>
+      </div>
+      <div class="reveal" style="--d:.12s">
+        <button class="btn btn--pill btn--wide" id="rsvpOpen" type="button">Confirmar</button>
+        <p class="rsvp__saved" id="rsvpSaved" hidden></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="ornament" aria-hidden="true">
+      <span></span>
+      <svg viewBox="0 0 64 76"><use href="#ico-gem"/></svg>
+      <span></span>
+    </div>
+    <p class="footer__script">Te espero para celebrar juntos</p>
+    <p class="footer__meta" id="footerMeta">Mis XV Años · Emma Maité</p>
+    <!-- <p class="footer__credit">Hecha a medida con HTML, CSS y JavaScript</p> -->
+  </footer>
+
+  <!-- ===================== Música opcional ===================== -->
+  <audio id="bgMusic" loop preload="none"></audio>
+  <button class="music-btn" id="musicBtn" type="button" hidden aria-label="Reproducir música" aria-pressed="false">
+    <span class="music-btn__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+
+  <!-- ===================== Modal de confirmación ===================== -->
+  <dialog class="modal" id="rsvpDialog" aria-labelledby="rsvpDialogTitle">
+    <div class="modal__box">
+      <button class="modal__close" type="button" id="rsvpClose" aria-label="Cerrar ventana">×</button>
+      <div id="rsvpModalBody"></div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/vendor/qrcode.min.js" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
